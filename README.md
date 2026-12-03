@@ -2,15 +2,12 @@
 
 <img src="./scene.svg" width="660" alt="A frame of 35mm film holding a starfield: a ringed planet lit from the left, drifting stars, and a comet crossing the frame"/>
 
-[website](https://rafathossain.com/) &nbsp;·&nbsp;
-[email](mailto:rafat.hossain@dal.ca)
+<br/><br/>
+
+<a href="https://rafathossain.com/"><img src="./tab-website.svg" height="26" alt="site"/></a>
+&nbsp;&nbsp;
+<a href="https://work.rafathossain.com/"><img src="./tab-website.svg" height="26" alt="work"/></a>
+&nbsp;&nbsp;
+<a href="mailto:rafat.hossain@dal.ca"><img src="./tab-email.svg" height="26" alt="mail"/></a>
 
 </div>
-
-<img src="./hd-stack.svg" width="660" alt="stack"/>
-
-<samp>languages&nbsp;&nbsp;&nbsp;python&nbsp;&nbsp;typescript&nbsp;&nbsp;javascript&nbsp;&nbsp;java&nbsp;&nbsp;c++&nbsp;&nbsp;c&nbsp;&nbsp;r&nbsp;&nbsp;sql</samp><br>
-<samp>ml&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pytorch&nbsp;&nbsp;numpy&nbsp;&nbsp;pandas&nbsp;&nbsp;scikit-learn&nbsp;&nbsp;mne&nbsp;&nbsp;ollama</samp><br>
-<samp>web&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;react&nbsp;&nbsp;next.js&nbsp;&nbsp;node&nbsp;&nbsp;express&nbsp;&nbsp;flask&nbsp;&nbsp;tailwind&nbsp;&nbsp;webgl2</samp><br>
-<samp>data&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;postgres&nbsp;&nbsp;mysql&nbsp;&nbsp;mongodb</samp><br>
-<samp>infra&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;docker&nbsp;&nbsp;aws&nbsp;&nbsp;gcp&nbsp;&nbsp;firebase&nbsp;&nbsp;vercel&nbsp;&nbsp;git</samp>
