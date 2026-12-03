@@ -4,10 +4,10 @@
 
 <br/><br/>
 
-<a href="https://rafathossain.com/"><img src="./tab-site.svg" height="28" alt="site"/></a>
-&nbsp;&nbsp;
-<a href="https://work.rafathossain.com/"><img src="./tab-work.svg" height="28" alt="work"/></a>
-&nbsp;&nbsp;
-<a href="mailto:rafat.hossain@dal.ca"><img src="./tab-mail.svg" height="28" alt="mail"/></a>
+<a href="https://rafathossain.com/"><img src="./tab-site.svg" width="212" alt="site"/></a>
+&nbsp;
+<a href="https://work.rafathossain.com/"><img src="./tab-work.svg" width="212" alt="work"/></a>
+&nbsp;
+<a href="mailto:rafat.hossain@dal.ca"><img src="./tab-mail.svg" width="212" alt="mail"/></a>
 
 </div>
