@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="26" viewBox="0 0 82 26">
+  <style>
+    .bg { fill: #13161b; stroke: #262b33; }
+    .label { fill: #c9d1d9; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; letter-spacing: 0.4px; }
+    .arrow { fill: #6e7681; font-size: 10px; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #f6f8fa; stroke: #d0d7de; }
+      .label { fill: #1f2328; }
+      .arrow { fill: #656d76; }
+    }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="81" height="25" rx="3" stroke-width="1"/>
+  <text x="41" y="16.5" text-anchor="middle" class="label">mail <tspan class="arrow">↗</tspan></text>
+</svg>
